@@ -26,6 +26,7 @@ const lang = Astro.currentLocale ?? defaultLang;
       <!-- Desktop Navigation Menu -->
       <div class="hidden lg:flex items-center gap-1 xl:gap-2 text-sm font-medium text-slate-300">
         <a href="#redesign" class="px-3 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-all whitespace-nowrap"><span data-i18n="nav_redesign">Редизайн</span></a>
+        <a href="#apps" class="px-3 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-all whitespace-nowrap"><span data-i18n="nav_apps">Додатки</span></a>
         <a href="#merch" class="px-3 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-all whitespace-nowrap"><span data-i18n="nav_merch">Мерч</span></a>
         <a href="#branding" class="px-3 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-all whitespace-nowrap"><span data-i18n="nav_branding">Айдентика</span></a>
         <a href="#about" class="px-3 py-1.5 rounded-lg hover:text-white hover:bg-white/5 transition-all whitespace-nowrap"><span data-i18n="nav_business">Бізнес та Кейс</span></a>
@@ -175,6 +176,10 @@ const lang = Astro.currentLocale ?? defaultLang;
 
         <a href="#redesign" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 flex items-center justify-between transition-all">
           <span data-i18n="nav_redesign">Редизайн</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
+        </a>
+        <a href="#apps" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 flex items-center justify-between transition-all">
+          <span data-i18n="nav_apps">Додатки</span>
           <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500"></i>
         </a>
         <a href="#merch" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 flex items-center justify-between transition-all">
